@@ -1,0 +1,5 @@
+{
+  "name": "PharmaPOS",
+  "description": "A professional, offline-first Pharmacy Point of Sale and Inventory Management System built with Electron, React, and SQLite.",
+  "requestFramePermissions": []
+}
